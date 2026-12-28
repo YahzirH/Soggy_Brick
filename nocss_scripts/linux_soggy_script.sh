@@ -1,6 +1,6 @@
 #!/bin/bash
 
-IMAGE_URL="https://example.com/wallpaper.jpg"
+IMAGE_URL="https://soggy.cat/img/soggycat.jpg"
 JPG_PATH="$HOME/Pictures/soggy_wallpaper.jpg"
 
 # Download the .jpg image

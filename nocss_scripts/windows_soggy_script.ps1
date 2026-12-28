@@ -1,5 +1,5 @@
 # Define URL and path
-$imageUrl = "https://example.com/wallpaper.jpg"
+$imageUrl = "https://soggy.cat/img/soggycat.jpg"
 $jpgPath  = "$env:USERPROFILE\Pictures\downloaded_wallpaper.jpg"
 
 # Download the .jpg image
